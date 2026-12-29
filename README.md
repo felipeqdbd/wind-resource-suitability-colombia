@@ -2,7 +2,7 @@
 
 Supplementary materials for the manuscript by Santiago Bernal-del Río, Luis Felipe Quesada-Bedoya, Riccardo Mereu, and Gilberto Osorio-Gómez.
 
-**Supplementary data version:** 1.0.0  
+**Supplementary data version:** 1.0.1  
 **Date:** 28 December 2026
 
 ## Contents
@@ -18,7 +18,7 @@ The survey workbook retains the participant identifiers X1–X28 used in the man
 
 The source catalogue links to official geospatial and statistical resources. Tabular inputs originally supplied as CSV or Excel files were incorporated into municipal-level spatial layers using ArcGIS. Spatial harmonization does not imply independently estimated municipal values where the original source had coarser geographic resolution.
 
-The cited URLs were checked on 28 December 2026 during manuscript revision; this is not the original download date. Some catalogues offer more recent releases. Historical extracts and processed GIS layers were not available for verification during this revision, and the current public versions should not be assumed to be identical to those used in the study. Restricted or unavailable resources are identified in the catalogue. The repository does not contain code or the processed ArcGIS project.
+URL checks during manuscript revision were recorded on 28 December 2026; this is not the original download date. Version 1.0.1 aligns the historical source identifiers and citation years for references [41], [44], [45], [52], and [54] with the preceding study (reference [14]). Direct access to the PDF cited in reference [50] was confirmed by an author on 28 December 2026. Some catalogues offer more recent releases. Historical extracts and processed GIS layers were not available for verification during this revision, and the current public versions should not be assumed to be identical to those used in the study. Restricted or unavailable resources are identified in the catalogue. The repository does not contain code or the processed ArcGIS project.
 
 ## Access and citation
 
